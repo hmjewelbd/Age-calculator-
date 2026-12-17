@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Age Calculator</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_milestones">Milestones</string>
+    <string name="nav_compare">Compare</string>
+    <string name="header_subtitle">PRECISION CHRONOGRAPH</string>
+    <string name="dob_label">Date of Birth</string>
+    <string name="target_date_label">Age As Of</string>
+    <string name="today_live_chip">Today (Live)</string>
+    <string name="custom_date_chip">Custom Date</string>
+    <string name="years_unit">Years</string>
+    <string name="months_unit">Months</string>
+    <string name="days_unit">Days</string>
+    <string name="next_birthday_title">Next Birthday</string>
+    <string name="birthday_today_banner">Happy Birthday! Celebrating today</string>
+    <string name="lifetime_breakdown_title">Lifetime Breakdown</string>
+    <string name="birth_profile_title">Birth Profile</string>
+    <string name="milestones_title">Life Milestones</string>
+    <string name="planetary_ages_title">Cosmic Ages</string>
+    <string name="compare_title">Compare Two Dates</string>
+    <string name="person_a_label">First Date / Person A</string>
+    <string name="person_b_label">Second Date / Person B</string>
+    <string name="invalid_date_range">Date of birth cannot be after the target date.</string>
+    <string name="cd_select_dob">Select date of birth</string>
+    <string name="cd_select_target_date">Select target calculation date</string>
+    <string name="cd_reset_today">Reset target date to today</string>
+    <string name="cd_swap_dates">Swap comparison dates</string>
+    <string name="cd_celestial_banner">Celestial astrolabe chronograph illustration</string>
+</resources>

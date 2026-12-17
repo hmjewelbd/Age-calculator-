@@ -1,0 +1,48 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Palette — Warm Editorial Parchment & Burnished Amber
+val IvoryBackground = Color(0xFFFBF8F3)
+val PurePaper = Color(0xFFFFFFFF)
+val SandSurfaceVariant = Color(0xFFF1EAE0)
+val WarmAmberPrimary = Color(0xFFB45309)
+val AmberGoldContainer = Color(0xFFFEF0C7)
+val DeepEspresso = Color(0xFF431A03)
+val TealSecondary = Color(0xFF0F766E)
+val SoftTealContainer = Color(0xFFCCFBF1)
+val DeepTealText = Color(0xFF06322E)
+val ObsidianTertiary = Color(0xFF1E293B)
+val SlateContainer = Color(0xFFE2E8F0)
+val InkOnLight = Color(0xFF171717)
+val MutedStone = Color(0xFF57534E)
+val WarmOutline = Color(0xFFD9D0C3)
+val WarmOutlineVariant = Color(0xFFEBE4D9)
+val TerracottaError = Color(0xFFBA1A1A)
+val SoftErrorContainer = Color(0xFFFFDAD6)
+
+// Dark Palette — Midnight Obsidian & Luminous Gold
+val MidnightObsidian = Color(0xFF0B0F17)
+val SlateSurface = Color(0xFF131A26)
+val DeepSlateVariant = Color(0xFF1D2638)
+val LuminousGold = Color(0xFFF59E0B)
+val DarkGoldInk = Color(0xFF281700)
+val BronzeContainer = Color(0xFF472C04)
+val PaleGoldText = Color(0xFFFDE68A)
+val CeladonTeal = Color(0xFF2DD4BF)
+val DarkTealInk = Color(0xFF032622)
+val DeepTealContainer = Color(0xFF113C38)
+val MintTealText = Color(0xFF99F6E4)
+val WarmCoralTertiary = Color(0xFFFB923C)
+val DarkCoralContainer = Color(0xFF431F0B)
+val LightOnDark = Color(0xFFF8FAFC)
+val SlateMuted = Color(0xFF94A3B8)
+val DarkOutline = Color(0xFF2D384D)
+val DarkOutlineVariant = Color(0xFF1F293B)
+
+// Dedicated Chronograph Backdrop Constants (used inside the hero timepiece banner)
+val ChronoDialDeep = Color(0xFF111827)
+val ChronoDialWarm = Color(0xFF2A1C12)
+val ChronoDialGold = Color(0xFFFBBF24)
+val ChronoDialGoldSoft = Color(0xFFFDE68A)
+val ChronoDialIvory = Color(0xFFFFFBEB)

@@ -1,0 +1,6 @@
+{
+  "name": "Age Calculator",
+  "description": "Precision age calculator with live lifetime breakdown, next birthday countdown, life milestones, planetary ages, and date comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
